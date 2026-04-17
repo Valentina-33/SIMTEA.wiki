@@ -56,6 +56,7 @@ EVT-14 | Evento persistido | Confirma que el evento fue almacenado para consulta
 
 ---
 3. **Tópicos.**
+
 En el sistema propuesto, los tópicos de mensajería representan los canales a través de los cuales se transmiten los eventos generados por los distintos componentes. Estos tópicos permiten desacoplar los productores y consumidores, facilitando una arquitectura distribuida, escalable y basada en eventos.
 
 Cada tópico agrupa eventos relacionados con una etapa o propósito específico dentro del flujo de gestión de equipajes, permitiendo su procesamiento en tiempo real (streaming) y su posterior análisis en procesos batch.
