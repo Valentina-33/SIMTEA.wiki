@@ -24,3 +24,12 @@ El uso de tecnologías de Big Data y procesamiento en streaming posibilita anali
 5. Definir e implementar reglas de detección de anomalías en el flujo de equipajes.
 Persistir los datos generados para su posterior análisis y visualización.
 
+
+
+actores del sistema
+eventos del sistema
+tópicos del sistema
+reglas de seguridad y anomalías
+alcance exacto del MVP
+arquitectura lógica inicial
+diagramas C4
